@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace [SITE_URL] with the verified Pages URL (no trailing slash) before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>[SITE_URL]/</loc></url>
+  <url><loc>[SITE_URL]/fr/</loc></url>
+  <url><loc>[SITE_URL]/help/</loc></url>
+  <url><loc>[SITE_URL]/fr/help/</loc></url>
+  <url><loc>[SITE_URL]/support/</loc></url>
+  <url><loc>[SITE_URL]/fr/support/</loc></url>
+  <url><loc>[SITE_URL]/privacy/</loc></url>
+  <url><loc>[SITE_URL]/fr/privacy/</loc></url>
+  <url><loc>[SITE_URL]/terms/</loc></url>
+  <url><loc>[SITE_URL]/fr/terms/</loc></url>
+  <url><loc>[SITE_URL]/data-deletion/</loc></url>
+  <url><loc>[SITE_URL]/fr/data-deletion/</loc></url>
+</urlset>
