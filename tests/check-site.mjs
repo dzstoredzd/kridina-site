@@ -99,7 +99,7 @@ for (const r of arPages) {
 // Sitemap lists every page
 const sitemap = fs.existsSync(path.join(ROOT, 'sitemap.xml')) ? fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8') : '';
 for (const r of [...arPages, ...[...frPages].map((p) => 'fr/' + p)]) {
-  const url = 'https://dzstoredzd.github.io/kridina-site/' + r.replace(/index\.html$/, '');
+  const url = 'https://yousoft.site/kridina-site/' + r.replace(/index\.html$/, '');
   if (!sitemap.includes(`<loc>${url}</loc>`)) fail(`sitemap.xml: missing ${url}`);
 }
 

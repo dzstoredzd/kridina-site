@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://dzstoredzd.github.io/kridina-site with the verified Pages URL (no trailing slash) before publishing. -->
+<!-- Replace https://yousoft.site/kridina-site with the verified Pages URL (no trailing slash) before publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dzstoredzd.github.io/kridina-site/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/help/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/help/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/support/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/support/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/privacy/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/privacy/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/terms/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/terms/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/data-deletion/</loc></url>
-  <url><loc>https://dzstoredzd.github.io/kridina-site/fr/data-deletion/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/help/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/help/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/support/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/support/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/privacy/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/privacy/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/terms/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/terms/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/data-deletion/</loc></url>
+  <url><loc>https://yousoft.site/kridina-site/fr/data-deletion/</loc></url>
 </urlset>
