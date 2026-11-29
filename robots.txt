@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Replace [SITE_URL] with the verified Pages URL before publishing.
-Sitemap: [SITE_URL]/sitemap.xml
+# Replace https://dzstoredzd.github.io/kridina-site with the verified Pages URL before publishing.
+Sitemap: https://dzstoredzd.github.io/kridina-site/sitemap.xml
