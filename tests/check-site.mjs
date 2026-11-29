@@ -39,6 +39,9 @@ function checkUrl(file, url, what) {
   const u = url.trim();
   if (u === '' || u.startsWith('#') || /^(mailto|tel):/i.test(u)) return;
   if (/^data:/i.test(u)) return;
+  // Plain navigation links to the official pages are allowed; resources
+  // (img/src/link/script) from other hosts never are.
+  if (what === 'a href' && /^https:\/\/(www\.facebook\.com|play\.google\.com)\//i.test(u)) return;
   if (/^(https?:)?\/\//i.test(u)) { fail(`${rel(file)}: external ${what} not allowed (no CDNs/trackers): ${u}`); return; }
   if (u.startsWith('/')) { fail(`${rel(file)}: root-absolute ${what} breaks under a subpath: ${u}`); return; }
   const t = resolveTarget(file, u);
