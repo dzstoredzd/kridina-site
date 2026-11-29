@@ -19,7 +19,7 @@ No npm dependencies. Verifies internal links/assets, lang/dir/title/description,
 
 ## Owner actions (before publishing)
 - **Pages must be enabled by the owner** (Settings > Pages > Build and deployment > Source: GitHub Actions). The repository is currently **private**; nothing is published until the owner decides (GitHub Pages availability for private repos depends on the plan; review current GitHub terms, and keep the site informational).
-- Replace placeholders: `[OWNER_LEGAL_NAME]`, `[OWNER_SUPPORT_EMAIL]`, `[DATE]` (privacy/terms effective date), `[FACEBOOK_PAGE_URL]`, `[SITE_URL]` (in `sitemap.xml` and `robots.txt`). `[PLAY_URL]` is not used yet: add a store link only after the Play listing is live.
+- Placeholders (all filled; no publisher name by owner choice): `[OWNER_SUPPORT_EMAIL]`, `[DATE]` (privacy/terms effective date), `[FACEBOOK_PAGE_URL]`, `[SITE_URL]` (in `sitemap.xml` and `robots.txt`). `[PLAY_URL]` is not used yet: add a store link only after the Play listing is live.
 - Privacy and terms are drafts pending legal review (Algerian law 18-07 as amended).
 - Replace screenshot slots in `help/` with real screenshots from the release build.
 - Keep the site's claims aligned with the app's actual behaviour and the Play Data Safety form.
